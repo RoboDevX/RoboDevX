@@ -1,6 +1,6 @@
 # Robert Picasio Jr.
 
-I'm a cybersecurity engineer focused on **Product, Detection, and AI Security**.
+I'm a cybersecurity engineer focused on **Product Security, AI Security, and Detection Engineering**.
 
 In my projects, I use threat modeling to identify where a design could fail, then write regression tests to check that the security controls hold up.
 
@@ -36,13 +36,13 @@ Behavioral network anomaly detection using Isolation Forest, rolling-window feat
 Threat Exposure Management · Application Security · Product Security · Cyber Data Science & Engineering
 
 **Engineering & Data**  
-Python · SQL · REST APIs · ETL Pipelines · Harness CI/CD · Git Actions · Data Engineering
+Python · SQL · REST APIs · ETL Pipelines · Harness CI/CD · GitHub Actions · Data Engineering
 
 **Cloud & Platforms**  
 AWS · Azure · GCP · Azure Databricks
 
 **Security Technologies**  
-GitHub Advanced Security · ArmorCode · Tenable · Mythos (Glasswing 5.2) · Codex · CrowdStrike · Cortex Xpanse · Uptycs
+GitHub Advanced Security · ArmorCode · Tenable · Claude Mythos 5.2 · Codex · CrowdStrike · Cortex Xpanse · Uptycs
 
 ## Certifications
 
