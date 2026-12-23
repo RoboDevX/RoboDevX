@@ -33,16 +33,16 @@ Behavioral network anomaly detection using Isolation Forest, rolling-window feat
 ## Technical Background
 
 **Security**  
-Threat Exposure Management · Application Security · Threat Intelligence · Detection Engineering · Vulnerability Management · MITRE ATT&CK
+Threat Exposure Management · Application Security · Product Security · Cyber Data Science & Engineering
 
 **Engineering & Data**  
-Python · SQL · REST APIs · ETL Pipelines · CI/CD · Data Engineering
+Python · SQL · REST APIs · ETL Pipelines · Harness CI/CD · Git Actions · Data Engineering
 
 **Cloud & Platforms**  
 AWS · Azure · GCP · Azure Databricks
 
 **Security Technologies**  
-Tenable · CrowdStrike · Cortex Xpanse · Uptycs
+GitHub Advanced Security · ArmorCode · Tenable · Mythos (Glasswing 5.2) · Codex · CrowdStrike · Cortex Xpanse · Uptycs
 
 ## Certifications
 
