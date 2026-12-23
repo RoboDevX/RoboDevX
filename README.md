@@ -1,12 +1,12 @@
 # Robert Picasio Jr.
 
-I'm a cybersecurity engineer focused on **product security**, especially how applications control what AI agents can access.
+I'm a cybersecurity engineer focused on **Product, Detection, and AI Security**.
 
 In my projects, I use threat modeling to identify where a design could fail, then write regression tests to check that the security controls hold up.
 
 ## Current Work
 
-I currently work as a **Cybersecurity Engineer in Threat Exposure Management**, with a growing focus on **Product Security**.
+I currently work as a **Cybersecurity Engineer in Threat Exposure Management**, with a growing focus on **Product, Detection, and AI Security**.
 
 My professional work and personal research focus on improving how security teams identify, understand, prioritize, and remediate security risk at scale.
 
@@ -22,7 +22,7 @@ I built ScopeLock to test that question with synthetic login records. The agent 
 
 [Threat model](https://github.com/RoboDevX/ScopeLock/blob/main/THREAT_MODEL.md) · [Security design review](https://github.com/RoboDevX/ScopeLock/blob/main/SECURITY_REVIEW.md) · [Regression tests](https://github.com/RoboDevX/ScopeLock/tree/main/tests)
 
-`Python` · `Product Security` · `Authorization` · `AI Security` · `Prompt Injection Testing` · `Threat Intelligence`
+`Python` · `Product Security` · `Authorization` · `AI Security` · `Application Security Testing` · `Threat Intelligence`
 
 ### [Machine Learning Network Anomaly Detection](https://github.com/RoboDevX/ML-Network-Anomaly-Detection)
 
