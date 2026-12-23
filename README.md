@@ -2,7 +2,7 @@
 
 Cybersecurity engineer building at the intersection of **security engineering, AI, and automation**.
 
-I focus on practical systems that help security teams investigate threats, detect malicious behavior, and reduce risk.
+I focus on practical systems that help security teams secure products through the SDLC, investigate threats, detect malicious behavior, and reduce risk.
 
 
 ## Current Work
