@@ -15,11 +15,11 @@ My professional work and personal research focus on improving how security teams
 
 ## Featured Projects
 
-### [Aegis — AI SOC](https://github.com/RoboDevX/Aegis-AI-SOC)
+### [ScopeLock — Authorization for AI Agents](https://github.com/RoboDevX/ScopeLock)
 
 Experimental AI-powered security operations environment for investigating security alerts, enriching threat intelligence, analyzing evidence, and evaluating secure agentic workflows.
 
-Aegis explores both sides of AI in cybersecurity: **using AI to support SOC investigations** and **enforcing deterministic security controls around the AI analyst itself**.
+ScopeLock explores both sides of AI in cybersecurity: **using AI to support SOC investigations** and **enforcing deterministic security controls around the AI analyst itself**.
 
 `Python` · `AI Security` · `Security Operations` · `Threat Intelligence` · `Detection Engineering` · `Agentic AI`
 
