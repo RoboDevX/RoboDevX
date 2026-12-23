@@ -7,7 +7,7 @@ I focus on practical systems that help security teams secure products through th
 
 ## Current Work
 
-I currently work as a **Cybersecurity Engineer in Threat Exposure Management**, with a growing focus on **AI Security scanning**.
+I currently work as a **Cybersecurity Engineer in Threat Exposure Management**, with a growing focus on **Product Security**.
 
 My professional work and personal research focus on improving how security teams identify, understand, prioritize, and remediate security risk at scale.
 
