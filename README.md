@@ -1,9 +1,8 @@
 # Robert Picasio Jr.
 
-Cybersecurity engineer building at the intersection of **security engineering, AI, and automation**.
+I'm a cybersecurity engineer focused on **product security**, especially how applications control what AI agents can access.
 
-I focus on practical systems that help security teams secure products through the SDLC, investigate threats, detect malicious behavior, and reduce risk.
-
+In my projects, I use threat modeling to identify where a design could fail, then write regression tests to check that the security controls hold up.
 
 ## Current Work
 
@@ -17,11 +16,13 @@ My professional work and personal research focus on improving how security teams
 
 ### [ScopeLock — Authorization for AI Agents](https://github.com/RoboDevX/ScopeLock)
 
-Experimental AI-powered security operations environment for investigating security alerts, enriching threat intelligence, analyzing evidence, and evaluating secure agentic workflows.
+Can a line in a threat report convince an AI agent to read another user's login history?
 
-ScopeLock explores both sides of AI in cybersecurity: **using AI to support SOC investigations** and **enforcing deterministic security controls around the AI analyst itself**.
+I built ScopeLock to test that question with synthetic login records. The agent can request a lookup, but the application checks the request against the assigned case before reading any records. A report can suggest another account to investigate. It can't grant access to that account.
 
-`Python` · `AI Security` · `Security Operations` · `Threat Intelligence` · `Detection Engineering` · `Agentic AI`
+[Threat model](https://github.com/RoboDevX/ScopeLock/blob/main/THREAT_MODEL.md) · [Security design review](https://github.com/RoboDevX/ScopeLock/blob/main/SECURITY_REVIEW.md) · [Regression tests](https://github.com/RoboDevX/ScopeLock/tree/main/tests)
+
+`Python` · `Product Security` · `Authorization` · `AI Security` · `Prompt Injection Testing` · `Threat Intelligence`
 
 ### [Machine Learning Network Anomaly Detection](https://github.com/RoboDevX/ML-Network-Anomaly-Detection)
 
